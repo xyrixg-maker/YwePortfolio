@@ -1,4 +1,3 @@
-
 /* =========================
    GENERAL SETTINGS
 ========================= */
@@ -9,13 +8,11 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-
 body {
     background-color: #f8f6f1;
     color: #29251f;
     font-family: Arial, sans-serif;
 }
-
 /* =========================
    NAVIGATION BAR
 ========================= */
@@ -58,7 +55,6 @@ header {
 .nav-links a:hover {
     color: #a47b52;
 }
-
 /* =========================
    HOME SECTION
 ========================= */
@@ -140,7 +136,6 @@ header {
     background-color: #a47b52;
     color: white;
 }
-
 /* =========================
    PROFILE PICTURE
 ========================= */
@@ -222,7 +217,6 @@ header {
     padding: 100px 10%;
     background-color: #ffffff;
 }
-
 .section-title {
     text-align: center;
     margin-bottom: 50px;
@@ -291,7 +285,6 @@ header {
 .detail-card p {
     color: #756d64;
 }
-
 /* ABOUT SECTION MOBILE VIEW */
 
 @media (max-width: 768px) {
@@ -308,8 +301,6 @@ header {
         font-size: 23px;
     }
 }
-
-
 /* =========================
    MY SKILLS - IMAGE CARDS
 ========================= */
@@ -331,7 +322,6 @@ header {
     gap: 25px;
     margin-top: 50px;
 }
-
 /* SKILL CARD */
 
 .skill-card {
@@ -369,7 +359,6 @@ header {
         black 45%
     );
 }
-
 /* TEXT CONTENT */
 
 .skill-content {
@@ -428,7 +417,6 @@ header {
 
 }
 
-
 /* =========================
    SERVICES - EDITORIAL LIST
 ========================= */
@@ -453,7 +441,6 @@ header {
     gap: 0;
     margin-top: 0;
 }
-
 .service-card {
     display: grid;
     grid-template-columns: 90px 1fr 150px;
@@ -477,7 +464,6 @@ header {
     background-color: rgba(255,255,255,0.35);
     box-shadow: none;
 }
-
 .service-icon {
     grid-area: icon;
     width: 65px;
@@ -554,8 +540,6 @@ header {
         margin-top: 10px;
     }
 }
-
-
 /* =========================
    WORK EXPERIENCE TIMELINE
 ========================= */
@@ -588,7 +572,6 @@ header {
     width: 2px;
     background-color: #c5a17d;
 }
-
 /* TIMELINE ITEM */
 
 .timeline-item {
@@ -610,7 +593,6 @@ header {
     border-radius: 50%;
     z-index: 2;
 }
-
 /* CONTENT */
 
 .timeline-content {
@@ -634,7 +616,6 @@ header {
     letter-spacing: 1px;
     margin-bottom: 15px;
 }
-
 .timeline-content h3 {
     color: #29251f;
     font-size: 23px;
@@ -658,7 +639,6 @@ header {
     color: #756d64;
     line-height: 2;
 }
-
 /* MOBILE VIEW */
 
 @media (max-width: 768px) {
@@ -680,8 +660,6 @@ header {
     }
 
 }
-
-
 /* ========================================
    PORTFOLIO GALLERY SECTION
 ======================================== */
@@ -706,7 +684,6 @@ header {
     letter-spacing: 5px;
     margin-bottom: 15px;
 }
-
 .portfolio-section .section-title h2 {
     color: #29251f;
     font-size: 42px;
@@ -733,7 +710,6 @@ header {
     max-width: 1200px;
     margin: 0 auto;
 }
-
 /* PORTFOLIO CARD */
 
 .portfolio-item {
@@ -817,7 +793,6 @@ header {
     }
 
 }
-
 /* RESPONSIVE MOBILE */
 
 @media (max-width: 600px) {
@@ -843,8 +818,6 @@ header {
     }
 
 }
-
-
 
 /* VIDEO SHOWCASE SECTION */
 
@@ -876,7 +849,6 @@ header {
     letter-spacing: normal;
     font-size: inherit;
 }
-
 .video-section .section-heading p {
     color: #756b61;
     font-size: 18px;
@@ -915,7 +887,6 @@ header {
     object-fit: contain;
     display: block;
 }
-
 .video-info {
     padding: 28px;
 }
@@ -946,7 +917,6 @@ header {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
 /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 650px) {
@@ -966,7 +936,6 @@ header {
         height: 250px;
     }
 }
-
 /* ==========================================
    CONTACT SECTION
 ========================================== */
@@ -1010,8 +979,6 @@ header {
     max-width: 650px;
     margin: auto;
 }
-
-
 /* ==========================================
    SOCIAL MEDIA CONTACT GRID
 ========================================== */
@@ -1048,7 +1015,6 @@ header {
     min-width: 0;
 }
 
-
 .social-card:hover {
     transform: translateY(-5px);
 
@@ -1057,8 +1023,6 @@ header {
 
     border-color: #a77b50;
 }
-
-
 /* ==========================================
    SOCIAL MEDIA ICONS
 ========================================== */
@@ -1081,7 +1045,6 @@ header {
 
     font-size: 27px;
 }
-
 
 /* INDIVIDUAL ICON COLORS */
 
@@ -1108,8 +1071,6 @@ header {
 .location .social-icon {
     color: #c07848;
 }
-
-
 /* ==========================================
    CONTACT INFORMATION
 ========================================== */
@@ -1136,8 +1097,6 @@ header {
 
     overflow-wrap: anywhere;
 }
-
-
 /* EXTERNAL LINK ARROW */
 
 .social-card .arrow {
@@ -1153,7 +1112,6 @@ header {
 .social-card:hover .arrow {
     transform: translate(4px, -4px);
 }
-
 
 /* ==========================================
    BOTTOM CONTACT MESSAGE
@@ -1186,8 +1144,6 @@ header {
 
     margin-bottom: 25px;
 }
-
-
 /* CONTACT BUTTON */
 
 .contact-btn {
@@ -1219,7 +1175,6 @@ header {
     transform: translateY(-3px);
 }
 
-
 /* ==========================================
    FOOTER
 ========================================== */
@@ -1249,7 +1204,6 @@ header {
 
     line-height: 1.8;
 }
-
 
 /* FOOTER SOCIAL ICONS */
 
@@ -1284,7 +1238,6 @@ header {
 
     transition: 0.3s;
 }
-
 .footer-socials a:hover {
     background-color: #a77b50;
 
@@ -1302,8 +1255,6 @@ header {
 
     color: #b7a99a;
 }
-
-
 /* ==========================================
    TABLET RESPONSIVENESS
 ========================================== */
@@ -1323,8 +1274,6 @@ header {
     }
 
 }
-
-
 /* ==========================================
    MOBILE RESPONSIVENESS
 ========================================== */
@@ -1363,7 +1312,6 @@ header {
 
         font-size: 23px;
     }
-
     .social-details h3 {
         font-size: 16px;
     }
@@ -1408,7 +1356,6 @@ header {
     letter-spacing: 4px;
     margin-bottom: 15px;
 }
-
 .contact-header h2 {
     color: #29231e;
     font-size: 42px;
@@ -1430,7 +1377,6 @@ header {
     max-width: 1300px;
     margin: 0 auto;
 }
-
 /* GENERAL CONTACT CARD */
 
 .social-card {
@@ -1450,7 +1396,6 @@ header {
 
     transition: all 0.3s ease;
 }
-
 /* ICON BOX */
 
 .social-icon {
@@ -1473,7 +1418,6 @@ header {
 .social-details {
     flex: 1;
 }
-
 .social-details h3 {
     font-size: 21px;
     font-weight: 700;
@@ -1495,7 +1439,6 @@ header {
     font-size: 20px;
     transition: all 0.3s ease;
 }
-
 /* =========================================
    INDIVIDUAL CONTACT COLORS
 ========================================= */
@@ -1528,7 +1471,6 @@ header {
 .facebook .arrow {
     color: #1877f2;
 }
-
 .facebook:hover {
     border-color: #1877f2;
     background: #f5f9ff;
@@ -1562,7 +1504,6 @@ header {
 .email .arrow {
     color: #a8794c;
 }
-
 .email:hover {
     border-color: #a8794c;
     background: #fdf9f5;
@@ -1584,7 +1525,6 @@ header {
     border-color: #32956d;
     background: #f5fbf7;
 }
-
 /* LOCATION - TERRACOTTA */
 
 .location .social-icon {
@@ -1601,7 +1541,6 @@ header {
     border-color: #ce8047;
     background: #fff9f4;
 }
-
 /* =========================================
    HOVER EFFECTS
 ========================================= */
@@ -1618,7 +1557,6 @@ header {
 .social-card:hover .arrow {
     transform: translate(4px, -4px);
 }
-
 /* =========================================
    PROJECT INVITATION / CONTACT CTA
 ========================================= */
@@ -1648,7 +1586,6 @@ header {
     font-size: 17px;
     line-height: 1.8;
 }
-
 /* CONTACT ME BUTTON */
 
 .contact-btn {
@@ -1676,7 +1613,6 @@ header {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(128, 90, 57, 0.2);
 }
-
 /* =========================================
    FOOTER
 ========================================= */
@@ -1704,7 +1640,6 @@ header {
     letter-spacing: 2px;
     margin-bottom: 10px;
 }
-
 .footer-brand p {
     color: #c5b8aa;
     font-size: 14px;
@@ -1735,7 +1670,6 @@ header {
 
     transition: all 0.3s ease;
 }
-
 .footer-socials a:hover {
     background: #a8794c;
     transform: translateY(-4px);
@@ -1756,7 +1690,6 @@ header {
     color: #c5b8aa;
     font-size: 13px;
 }
-
 /* =========================================
    TABLET RESPONSIVE DESIGN
 ========================================= */
@@ -1792,7 +1725,6 @@ header {
     }
 
 }
-
 /* =========================================
    MOBILE RESPONSIVE DESIGN
 ========================================= */
@@ -1825,7 +1757,6 @@ header {
         padding: 18px;
         gap: 15px;
     }
-
     .social-icon {
         width: 55px;
         height: 55px;
@@ -1892,7 +1823,6 @@ header {
 .social-card .arrow {
     color: #ffffff !important;
 }
-
 /* Give each icon a translucent background */
 .social-card .social-icon {
     background: rgba(255, 255, 255, 0.20) !important;
@@ -1924,7 +1854,6 @@ header {
 .social-card.email {
     background: #a8794c !important;
 }
-
 /* PHONE - GREEN */
 .social-card.phone {
     background: #278b65 !important;
@@ -1959,7 +1888,6 @@ header {
         min-height: 105px;
     }
 }
-
 /* =========================================
    YWEPORTFOLIO - QUIET SAGE COLOR THEME
 ========================================= */
@@ -1988,7 +1916,6 @@ nav,
 header {
     background-color: var(--beige);
 }
-
 nav a,
 .navbar a,
 header nav a {
@@ -2029,7 +1956,6 @@ nav a:hover,
 .home p {
     color: var(--taupe);
 }
-
 /* BUTTONS */
 
 .btn,
@@ -2060,7 +1986,6 @@ nav a:hover,
     background-color: var(--taupe);
     color: var(--white);
 }
-
 /* ABOUT ME */
 
 .about-section {
@@ -2096,7 +2021,6 @@ nav a:hover,
 .skill-card h3 {
     color: var(--charcoal);
 }
-
 /* SERVICES */
 
 .services-section {
@@ -2124,7 +2048,6 @@ nav a:hover,
 .projects-section h2 {
     color: var(--charcoal);
 }
-
 .timeline-item {
     border-color: var(--sage);
 }
@@ -2155,7 +2078,6 @@ nav a:hover,
 .video-section h3 {
     color: var(--charcoal);
 }
-
 .video-wrapper {
     background-color: var(--charcoal);
     border-color: var(--sage);
@@ -2191,7 +2113,6 @@ nav a:hover,
 .social-card .social-details p {
     color: var(--taupe) !important;
 }
-
 .social-card .social-icon {
     background: var(--sage) !important;
     color: var(--charcoal) !important;
@@ -2219,7 +2140,6 @@ nav a:hover,
 .contact-cta p {
     color: var(--taupe);
 }
-
 /* FOOTER */
 
 .footer {
@@ -2251,7 +2171,6 @@ nav a:hover,
 .services-section .section-title h2 {
     color: #FFFFFF !important;
 }
-
 /* Highlighted word: Services */
 .services-section .section-title h2 span {
     color: #EBDAB0 !important;
@@ -2271,7 +2190,6 @@ nav a:hover,
 .services-section .service-card p {
     color: #FFFFFF !important;
 }
-
 /* Let's Discuss links */
 .services-section .service-card a {
     color: #EBDAB0 !important;
@@ -2298,7 +2216,6 @@ nav a:hover,
     max-width: 650px;
     margin: auto;
 }
-
 .qr-section .section-label {
     color: #a47b52;
     font-weight: bold;
@@ -2325,7 +2242,6 @@ nav a:hover,
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
 }
-
 .qr-image img {
     display: block;
     width: 230px;
@@ -2352,15 +2268,9 @@ nav a:hover,
     margin-top: 15px;
     transition: 0.3s;
 }
-
 .qr-button:hover {
     background: #29251f;
 }
-
-
-
-
-
 /* =========================================
    VIDEO SHOWCASE SECTION
 ========================================= */
@@ -2373,8 +2283,6 @@ nav a:hover,
     box-sizing: border-box;
     background-color: #f5efdf;
 }
-
-
 /* =========================================
    SECTION HEADING
 ========================================= */
@@ -2410,8 +2318,6 @@ nav a:hover,
     max-width: 650px;
     margin: 0 auto;
 }
-
-
 /* =========================================
    VIDEO CONTAINER
    TWO COLUMN LAYOUT
@@ -2425,8 +2331,6 @@ nav a:hover,
     width: 100%;
     align-items: stretch;
 }
-
-
 /* =========================================
    VIDEO CARDS
 ========================================= */
@@ -2456,8 +2360,6 @@ nav a:hover,
     transform: translateY(-5px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
-
-
 /* =========================================
    VIDEO PLAYER
    LARGE NORMAL VIEWING SIZE
@@ -2495,8 +2397,6 @@ nav a:hover,
     position: absolute;
     inset: 0;
 }
-
-
 /* =========================================
    VIDEO INFORMATION
 ========================================= */
@@ -2534,8 +2434,6 @@ nav a:hover,
 
     margin: 0;
 }
-
-
 /* =========================================
    LARGE DESKTOP
 ========================================= */
@@ -2555,7 +2453,6 @@ nav a:hover,
     }
 
 }
-
 
 /* =========================================
    TABLET
@@ -2585,8 +2482,6 @@ nav a:hover,
     }
 
 }
-
-
 /* =========================================
    MOBILE
 ========================================= */
@@ -2631,4 +2526,2141 @@ nav a:hover,
         font-size: 15px;
     }
 
+}
+/* =========================================================
+   YWE PRODUCTION — MONOCHROME BRAND THEME
+   Inspired by the supplied black-and-white YWE logo.
+   This theme layer intentionally preserves the existing
+   HTML structure, classes, gallery layout, and video embeds.
+========================================================= */
+
+:root {
+    --ywe-black: #111111;
+    --ywe-charcoal: #202020;
+    --ywe-mid: #555555;
+    --ywe-gray: #777777;
+    --ywe-silver: #d9d9d9;
+    --ywe-line: #e7e7e7;
+    --ywe-soft: #f5f5f5;
+    --ywe-white: #ffffff;
+    --ywe-shadow: 0 14px 38px rgba(0, 0, 0, 0.07);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--ywe-soft);
+    color: var(--ywe-black);
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Subtle geometric background texture */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.23;
+    background-image:
+        linear-gradient(30deg, transparent 48%, rgba(0,0,0,.035) 49%, rgba(0,0,0,.035) 51%, transparent 52%),
+        linear-gradient(150deg, transparent 48%, rgba(0,0,0,.035) 49%, rgba(0,0,0,.035) 51%, transparent 52%);
+    background-size: 90px 156px;
+}
+/* NAVIGATION */
+header {
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--ywe-line);
+    box-shadow: 0 5px 22px rgba(0,0,0,.045);
+    backdrop-filter: blur(14px);
+}
+
+.logo {
+    color: var(--ywe-black);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span,
+.welcome,
+.subtitle,
+.section-title h2 span,
+.video-section .section-heading h2 span,
+.video-section .section-heading > span,
+.portfolio-section .subtitle,
+.portfolio-info span,
+.video-category,
+.timeline-date,
+.timeline-content h4,
+.skill-card h3,
+.detail-card h4,
+.service-card a,
+.qr-section h3,
+.qr-section .section-label,
+.contact-subtitle,
+.eyebrow {
+    color: var(--ywe-mid) !important;
+}
+.nav-links a {
+    color: var(--ywe-charcoal);
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.back-link:hover {
+    color: var(--ywe-black);
+}
+
+/* HERO */
+.hero {
+    background:
+        radial-gradient(circle at 82% 45%, rgba(0,0,0,.055), transparent 30%),
+        linear-gradient(135deg, #ffffff 0%, #f4f4f4 100%);
+}
+.hero h1,
+.hero h1 span {
+    color: var(--ywe-black);
+}
+
+.hero h2 {
+    color: var(--ywe-mid);
+}
+
+.hero-text p,
+.about-text p,
+.skills-intro,
+.services-intro,
+.experience-intro,
+.portfolio-intro,
+.video-section .section-heading p {
+    color: var(--ywe-gray);
+}
+
+.profile-photo {
+    border: 8px solid #fff;
+    outline: 1px solid var(--ywe-silver);
+    box-shadow: 0 22px 55px rgba(0,0,0,.14);
+}
+/* BUTTONS */
+.btn,
+.qr-button {
+    background: var(--ywe-black);
+    color: var(--ywe-white);
+    border: 1px solid var(--ywe-black);
+    border-radius: 4px;
+    letter-spacing: .4px;
+}
+
+.btn:hover,
+.qr-button:hover {
+    background: var(--ywe-mid);
+    border-color: var(--ywe-mid);
+    color: var(--ywe-white);
+}
+
+.btn.outline {
+    color: var(--ywe-black);
+    border: 1px solid var(--ywe-black);
+    background: transparent;
+}
+
+.btn.outline:hover {
+    background: var(--ywe-black);
+    color: var(--ywe-white);
+}
+
+/* SECTION BACKGROUNDS */
+.section,
+.portfolio-section,
+.experience-section,
+.contact-section {
+    background: #ffffff;
+}
+.skills-section,
+.video-section {
+    background: #f4f4f4;
+}
+
+.services-section,
+.qr-section {
+    background: #ededed;
+}
+
+/* ABOUT */
+.detail-card {
+    background: #f7f7f7;
+    border: 1px solid var(--ywe-line);
+    border-left: 4px solid var(--ywe-black);
+    border-radius: 6px;
+}
+
+.detail-card h4 {
+    color: var(--ywe-black) !important;
+}
+
+/* SKILLS */
+.skill-card {
+    background: #ffffff;
+    border: 1px solid var(--ywe-line);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.035);
+}
+.skill-card:hover {
+    box-shadow: var(--ywe-shadow);
+}
+
+.skill-card h3 {
+    color: var(--ywe-black) !important;
+}
+
+/* SERVICES */
+.service-card {
+    border-bottom: 1px solid #d2d2d2;
+}
+
+.service-card:hover {
+    background: rgba(255,255,255,.62);
+}
+
+.service-icon {
+    background: var(--ywe-black);
+    color: #ffffff;
+    border-radius: 5px;
+}
+.service-card h3 {
+    color: var(--ywe-black);
+}
+
+.service-card a {
+    color: var(--ywe-black) !important;
+}
+
+/* PROJECT TIMELINE */
+.timeline::before {
+    background: #bdbdbd;
+}
+
+.timeline-dot {
+    background: var(--ywe-black);
+    border-color: #f4f4f4;
+}
+
+.timeline-content {
+    background: #ffffff;
+    border: 1px solid var(--ywe-line);
+    border-radius: 7px;
+}
+
+.timeline-content h3 {
+    color: var(--ywe-black);
+}
+
+.timeline-content h4,
+.timeline-date {
+    color: var(--ywe-mid) !important;
+}
+/* PORTFOLIO CARDS */
+.portfolio-item {
+    background: #ffffff;
+    border: 1px solid var(--ywe-line);
+    border-radius: 7px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.045);
+}
+
+.portfolio-image {
+    background: #eeeeee;
+}
+
+.portfolio-info h3 {
+    color: var(--ywe-black);
+}
+
+.portfolio-info p {
+    color: var(--ywe-gray);
+}
+
+/* VIDEO SHOWCASE */
+.video-section {
+    max-width: none;
+    background: #f1f1f1;
+}
+
+.video-section .section-heading h2 {
+    color: var(--ywe-black);
+}
+.video-card {
+    background: #ffffff;
+    border: 1px solid var(--ywe-line);
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.045);
+}
+
+.video-card:hover {
+    box-shadow: var(--ywe-shadow);
+}
+
+.video-wrapper {
+    background: #111111;
+}
+
+.video-info h3 {
+    color: var(--ywe-black);
+}
+
+.video-info p {
+    color: var(--ywe-gray);
+}
+
+/* QR / MORE SAMPLES */
+.qr-section {
+    background: linear-gradient(135deg, #eeeeee, #ffffff);
+}
+
+.qr-image img {
+    border: 1px solid var(--ywe-line);
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+.qr-section h3 {
+    color: var(--ywe-black) !important;
+}
+
+/* CONTACT */
+.social-card {
+    background: #ffffff;
+    border: 1px solid var(--ywe-line);
+    border-radius: 7px;
+}
+
+.social-card:hover {
+    border-color: var(--ywe-black);
+    box-shadow: 0 12px 28px rgba(0,0,0,.08);
+}
+
+.social-details h3 {
+    color: var(--ywe-black);
+}
+
+.social-details p {
+    color: var(--ywe-gray);
+}
+
+/* FOOTER */
+footer {
+    background: var(--ywe-black);
+    color: #ffffff;
+}
+/* GLOBAL FINISH */
+.section-title h2,
+.contact-header h2,
+.contact-heading h2 {
+    color: var(--ywe-black);
+}
+
+::selection {
+    background: var(--ywe-black);
+    color: #ffffff;
+}
+
+/* RESPONSIVE POLISH */
+@media (max-width: 768px) {
+    header {
+        padding: 18px 6%;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        background: linear-gradient(160deg, #ffffff, #f1f1f1);
+    }
+
+    .profile-photo {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================================
+   YWE PRODUCTION LOGO
+========================================= */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.brand-logo:hover {
+    transform: scale(1.04);
+}
+
+.brand-logo img {
+    display: block;
+    width: 100px;
+    height: 85px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* NAVIGATION ALIGNMENT */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .brand-logo img {
+        width: 80px;
+        height: 70px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .brand-logo img {
+        width: 70px;
+        height: 65px;
+    }
+
+}
+.brand-logo img {
+    width: 110px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    background: transparent;
+}
+
+.brand-logo img {
+    display: block;
+    width: 110px;
+    height: 90px;
+    object-fit: contain;
+    background: transparent;
+    border: none;
+}
+
+/* =====================================================
+   YWE PRODUCTION - BLACK & WHITE GRADIENT THEME
+   Complete monochrome color override
+===================================================== */
+
+:root {
+    --primary: #080808;
+    --secondary: #252525;
+    --accent: #777777;
+    --silver: #BDBDBD;
+    --light: #F5F5F5;
+    --white: #FFFFFF;
+    --black: #080808;
+
+    --gradient-dark: linear-gradient(
+        135deg,
+        #080808,
+        #353535
+    );
+
+    --gradient-light: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #D9D9D9
+    );
+
+    --gradient-main: linear-gradient(
+        120deg,
+        #080808 0%,
+        #555555 50%,
+        #FFFFFF 100%
+    );
+
+    --shadow-dark: 0 10px 30px rgba(0,0,0,.15);
+}
+
+/* GLOBAL */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+}
+
+/* REMOVE OLD COLORED BACKGROUNDS */
+
+section,
+.section,
+.hero,
+.about-section,
+.skills-section,
+.services-section,
+.experience-section,
+.portfolio-section,
+.contact-section {
+    background-color: #FFFFFF;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(255,255,255,.96) !important;
+    border-bottom: 1px solid #DDDDDD;
+    box-shadow: 0 4px 20px rgba(0,0,0,.07);
+    backdrop-filter: blur(15px);
+}
+
+.logo,
+.logo span {
+    color: #111111 !important;
+}
+
+.nav-links a {
+    color: #222222 !important;
+    transition: .3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #777777 !important;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background:
+        linear-gradient(
+            120deg,
+            #FFFFFF 0%,
+            #F0F0F0 55%,
+            #D9D9D9 100%
+        ) !important;
+}
+
+.hero h1,
+.hero h1 span {
+    color: #080808 !important;
+}
+
+.hero h2 {
+    color: #555555 !important;
+}
+
+.hero p {
+    color: #666666 !important;
+}
+
+/* PROFILE IMAGE */
+
+.profile-photo {
+    border: 6px solid #FFFFFF;
+    outline: 2px solid #BDBDBD;
+    box-shadow: 0 15px 40px rgba(0,0,0,.16);
+}
+
+/* ALL BUTTONS */
+
+.btn,
+.qr-button {
+    background: var(--gradient-dark) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #222222 !important;
+    transition: .3s ease;
+}
+
+.btn:hover,
+.qr-button:hover {
+    background: var(--gradient-light) !important;
+    color: #080808 !important;
+    border-color: #888888 !important;
+    transform: translateY(-3px);
+}
+
+.btn.outline {
+    background: transparent !important;
+    color: #111111 !important;
+    border: 1px solid #111111 !important;
+}
+
+.btn.outline:hover {
+    background: #111111 !important;
+    color: #FFFFFF !important;
+}
+
+/* SECTION TITLES */
+
+.section-title h2,
+.section-heading h2,
+.contact-header h2,
+.contact-heading h2 {
+    color: #111111 !important;
+}
+
+.section-title span,
+.section-heading span,
+.subtitle,
+.welcome,
+.eyebrow {
+    color: #777777 !important;
+}
+
+/* ABOUT SECTION */
+
+.about-section,
+.section {
+    background: #FFFFFF !important;
+}
+
+.about-text p,
+.skills-intro,
+.services-intro,
+.experience-intro,
+.portfolio-intro {
+    color: #666666 !important;
+}
+
+.detail-card {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+
+    border: 1px solid #DDDDDD !important;
+    border-left: 4px solid #111111 !important;
+}
+
+.detail-card h4 {
+    color: #111111 !important;
+}
+
+/* SKILLS SECTION */
+
+.skills-section {
+    background: #F2F2F2 !important;
+}
+
+.skill-card {
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+
+    border: 1px solid #DDDDDD !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+    transition: .3s ease;
+}
+
+.skill-card:hover {
+    background: #FFFFFF !important;
+    border-color: #777777 !important;
+    box-shadow: var(--shadow-dark);
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    color: #111111 !important;
+}
+
+/* SERVICES SECTION */
+
+.services-section {
+    background: #FFFFFF !important;
+}
+
+.service-card {
+    background: transparent !important;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.service-card:hover {
+    background: #F2F2F2 !important;
+}
+
+.service-card h3 {
+    color: #111111 !important;
+}
+
+.service-icon {
+    background: var(--gradient-dark) !important;
+    color: #FFFFFF !important;
+}
+
+.service-card a {
+    color: #333333 !important;
+}
+
+/* EXPERIENCE / TIMELINE */
+
+.experience-section {
+    background: #F5F5F5 !important;
+}
+
+.timeline::before {
+    background: #AAAAAA !important;
+}
+
+.timeline-dot {
+    background: #111111 !important;
+    border: 3px solid #FFFFFF !important;
+}
+
+.timeline-content {
+    background: #FFFFFF !important;
+    border: 1px solid #DDDDDD !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,.05);
+}
+
+.timeline-content h3,
+.timeline-content h4 {
+    color: #222222 !important;
+}
+
+.timeline-date {
+    color: #777777 !important;
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio-section {
+    background: #FFFFFF !important;
+}
+
+.portfolio-item {
+    background: #FFFFFF !important;
+    border: 1px solid #DDDDDD !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+    transition: .3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.portfolio-image {
+    background: #EEEEEE !important;
+}
+
+.portfolio-info h3 {
+    color: #111111 !important;
+}
+
+.portfolio-info p {
+    color: #666666 !important;
+}
+
+/* VIDEO SHOWCASE */
+
+.video-section {
+    background: #F1F1F1 !important;
+}
+
+.video-card {
+    background: #FFFFFF !important;
+    border: 1px solid #DDDDDD !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.video-card:hover {
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.video-wrapper {
+    background: #080808 !important;
+}
+
+.video-info h3 {
+    color: #111111 !important;
+}
+
+.video-info p {
+    color: #666666 !important;
+}
+
+.video-category {
+    color: #777777 !important;
+}
+
+/* QR / MORE SAMPLES */
+
+.qr-section {
+    background: linear-gradient(
+        135deg,
+        #EEEEEE,
+        #FFFFFF
+    ) !important;
+}
+
+.qr-section h3,
+.qr-section .section-label {
+    color: #222222 !important;
+}
+
+.qr-image img {
+    border: 1px solid #DDDDDD;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background: #F5F5F5 !important;
+}
+
+.social-card {
+    background: #FFFFFF !important;
+    border: 1px solid #DDDDDD !important;
+    transition: .3s ease;
+}
+
+.social-card:hover {
+    border-color: #555555 !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,.10);
+}
+
+.social-details h3 {
+    color: #111111 !important;
+}
+
+.social-details p {
+    color: #666666 !important;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--gradient-dark) !important;
+    color: #FFFFFF !important;
+}
+
+footer a {
+    color: #FFFFFF !important;
+}
+
+footer a:hover {
+    color: #BBBBBB !important;
+}
+
+/* FORMS AND INPUTS */
+
+input,
+textarea,
+select {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    border: 1px solid #CCCCCC !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #555555 !important;
+    outline: none;
+}
+
+/* ICONS */
+
+i,
+svg {
+    transition: .3s ease;
+}
+
+/* SELECTION */
+
+::selection {
+    background: #111111;
+    color: #FFFFFF;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #EEEEEE;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #111111,
+        #888888
+    );
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555555;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    body {
+        background: #FFFFFF !important;
+    }
+
+    .hero {
+        background: linear-gradient(
+            160deg,
+            #FFFFFF,
+            #EEEEEE
+        ) !important;
+    }
+
+    .skill-card,
+    .portfolio-item,
+    .video-card {
+        box-shadow: 0 5px 18px rgba(0,0,0,.06);
+    }
+
+}
+
+/* =====================================================
+   YWE PRODUCTION
+   BLACK - GRAY - WHITE GRADIENT THEME
+   FINAL WEBSITE COLOR OVERRIDE
+===================================================== */
+
+:root {
+    --ywe-black: #111111;
+    --ywe-dark: #252525;
+    --ywe-charcoal: #444444;
+    --ywe-gray: #888888;
+    --ywe-silver: #C5C5C5;
+    --ywe-light: #EEEEEE;
+    --ywe-white: #FFFFFF;
+
+    --ywe-dark-gradient:
+        linear-gradient(135deg, #111111, #555555);
+
+    --ywe-light-gradient:
+        linear-gradient(135deg, #FFFFFF, #D5D5D5);
+
+    --ywe-main-gradient:
+        linear-gradient(120deg, #222222, #888888, #EEEEEE);
+}
+
+/* =========================================
+   GLOBAL FONT COLOR
+========================================= */
+
+html,
+body {
+    color: #111111 !important;
+    background: #FFFFFF !important;
+}
+
+body * {
+    color: #111111;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, label, small,
+strong, b, li, a {
+    color: #111111 !important;
+}
+
+/* Preserve icon visibility and monochrome colors */
+
+i, svg {
+    color: #111111;
+}
+
+/* =========================================
+   MAIN BACKGROUND
+========================================= */
+
+body {
+    background:
+        linear-gradient(
+            135deg,
+            #FFFFFF 0%,
+            #F0F0F0 45%,
+            #D5D5D5 100%
+        ) !important;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+header,
+.navbar,
+nav {
+    background: rgba(255,255,255,.96) !important;
+    border-bottom: 1px solid #D0D0D0 !important;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+}
+
+.logo,
+.logo span,
+.nav-links a {
+    color: #111111 !important;
+}
+
+.nav-links a:hover {
+    color: #777777 !important;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    background:
+        linear-gradient(
+            120deg,
+            #FFFFFF,
+            #E8E8E8,
+            #C8C8C8
+        ) !important;
+}
+
+.hero h1,
+.hero h1 span,
+.hero h2,
+.hero p {
+    color: #111111 !important;
+}
+
+/* =========================================
+   SECTION BACKGROUNDS
+========================================= */
+
+section,
+.section,
+.about-section,
+.services-section,
+.portfolio-section,
+.contact-section {
+    background:
+        linear-gradient(
+            135deg,
+            #FFFFFF,
+            #F1F1F1
+        ) !important;
+}
+
+.skills-section,
+.experience-section,
+.video-section {
+    background:
+        linear-gradient(
+            135deg,
+            #E5E5E5,
+            #FFFFFF
+        ) !important;
+}
+
+/* =========================================
+   SECTION TITLES
+========================================= */
+
+.section-title h2,
+.section-heading h2,
+.section-title span,
+.section-heading span,
+.section-title p,
+.section-heading p,
+.subtitle,
+.welcome,
+.eyebrow {
+    color: #111111 !important;
+}
+
+/* =========================================
+   SERVICES SECTION
+========================================= */
+
+.services-section {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #E5E5E5
+    ) !important;
+}
+
+.service-card {
+    background: linear-gradient(
+        110deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+
+    border-bottom: 1px solid #CCCCCC !important;
+    border-radius: 8px;
+    transition: .3s ease;
+}
+
+.service-card:hover {
+    background: linear-gradient(
+        120deg,
+        #DADADA,
+        #FFFFFF
+    ) !important;
+
+    transform: translateY(-3px);
+}
+
+.service-card h3,
+.service-card p,
+.service-card a,
+.service-card span {
+    color: #111111 !important;
+}
+
+.service-icon {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #666666
+    ) !important;
+
+    color: #FFFFFF !important;
+}
+
+.service-icon i,
+.service-icon svg {
+    color: #FFFFFF !important;
+}
+
+/* =========================================
+   CONTACT SECTION
+   REMOVE INSTAGRAM, FACEBOOK, TIKTOK,
+   EMAIL, PHONE AND LOCATION COLORS
+========================================= */
+
+.social-card,
+.contact-card,
+.contact-item,
+.social-item {
+    background: linear-gradient(
+        120deg,
+        #FFFFFF,
+        #DADADA
+    ) !important;
+
+    border: 1px solid #CCCCCC !important;
+    border-radius: 9px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.07);
+    transition: .3s ease;
+}
+
+.social-card:hover,
+.contact-card:hover,
+.contact-item:hover,
+.social-item:hover {
+    background: linear-gradient(
+        120deg,
+        #D0D0D0,
+        #FFFFFF
+    ) !important;
+
+    border-color: #777777 !important;
+    transform: translateY(-4px);
+}
+
+/* Contact text */
+
+.social-card h3,
+.social-card p,
+.social-card span,
+.social-card a,
+.contact-card h3,
+.contact-card p,
+.contact-card span,
+.contact-item h3,
+.contact-item p {
+    color: #111111 !important;
+}
+
+/* Contact icon boxes */
+
+.social-icon,
+.contact-icon,
+.social-card .icon {
+    background: linear-gradient(
+        135deg,
+        #222222,
+        #777777
+    ) !important;
+
+    color: #FFFFFF !important;
+}
+
+.social-icon i,
+.contact-icon i,
+.social-icon svg,
+.contact-icon svg {
+    color: #FFFFFF !important;
+}
+
+/* =========================================
+   PROJECT CALL-TO-ACTION
+   HAVE A PROJECT IN MIND?
+========================================= */
+
+.project-cta,
+.cta-section,
+.contact-cta {
+    background: linear-gradient(
+        120deg,
+        #D5D5D5,
+        #FFFFFF,
+        #C8C8C8
+    ) !important;
+
+    border: 1px solid #CCCCCC !important;
+    border-radius: 18px;
+}
+
+.project-cta h2,
+.project-cta p,
+.cta-section h2,
+.cta-section p,
+.contact-cta h2,
+.contact-cta p {
+    color: #111111 !important;
+}
+
+/* =========================================
+   PORTFOLIO CARDS
+========================================= */
+
+.portfolio-item,
+.portfolio-card {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #E8E8E8
+    ) !important;
+
+    border: 1px solid #CCCCCC !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.07);
+}
+
+.portfolio-item h3,
+.portfolio-item p,
+.portfolio-card h3,
+.portfolio-card p {
+    color: #111111 !important;
+}
+
+.portfolio-item:hover,
+.portfolio-card:hover {
+    box-shadow: 0 15px 35px rgba(0,0,0,.14);
+}
+
+/* =========================================
+   VIDEO CARDS
+========================================= */
+
+.video-card {
+    background: #FFFFFF !important;
+    border: 1px solid #CCCCCC !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.07);
+}
+
+.video-card h3,
+.video-card p,
+.video-info h3,
+.video-info p {
+    color: #111111 !important;
+}
+
+.video-wrapper {
+    background: #111111 !important;
+}
+
+/* =========================================
+   SKILL CARDS
+========================================= */
+
+.skill-card {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #E5E5E5
+    ) !important;
+
+    border: 1px solid #CCCCCC !important;
+}
+
+.skill-card h3,
+.skill-card p,
+.skill-card span {
+    color: #111111 !important;
+}
+
+/* =========================================
+   ABOUT AND EXPERIENCE
+========================================= */
+
+.detail-card,
+.timeline-content {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #E8E8E8
+    ) !important;
+
+    border: 1px solid #CCCCCC !important;
+}
+
+.detail-card *,
+.timeline-content * {
+    color: #111111 !important;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button,
+.btn,
+.qr-button {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #555555
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: 1px solid #222222 !important;
+    transition: .3s ease;
+}
+
+button *,
+.btn *,
+.qr-button * {
+    color: #FFFFFF !important;
+}
+
+button:hover,
+.btn:hover,
+.qr-button:hover {
+    background: linear-gradient(
+        135deg,
+        #CCCCCC,
+        #FFFFFF
+    ) !important;
+
+    color: #111111 !important;
+    border-color: #777777 !important;
+}
+
+button:hover *,
+.btn:hover *,
+.qr-button:hover * {
+    color: #111111 !important;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #444444
+    ) !important;
+
+    color: #FFFFFF !important;
+}
+
+footer * {
+    color: #FFFFFF !important;
+}
+
+footer a:hover {
+    color: #BBBBBB !important;
+}
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+input,
+textarea,
+select {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    border: 1px solid #BBBBBB !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #777777 !important;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #EEEEEE;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #111111,
+        #888888
+    );
+
+    border-radius: 10px;
+}
+
+/* =========================================
+   TEXT SELECTION
+========================================= */
+
+::selection {
+    background: #222222;
+    color: #FFFFFF;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .social-card,
+    .contact-card,
+    .service-card,
+    .portfolio-item,
+    .skill-card {
+        box-shadow: 0 5px 18px rgba(0,0,0,.06);
+    }
+
+    .project-cta,
+    .cta-section {
+        border-radius: 12px;
+    }
+
+}
+
+/* ================================================
+   YWE PRODUCTION - MONOCHROME BRAND THEME
+   BLACK / DARK GRAY / SILVER / WHITE
+================================================ */
+
+/* BRAND COLORS */
+:root {
+    --ywe-black: #111111;
+    --ywe-dark: #222222;
+    --ywe-gray: #555555;
+    --ywe-silver: #BDBDBD;
+    --ywe-light-gray: #E8E8E8;
+    --ywe-white: #FFFFFF;
+}
+
+/* GLOBAL TEXT */
+html,
+body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+}
+
+body,
+body p,
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body li,
+body label,
+body a,
+body span,
+body strong {
+    color: #111111 !important;
+}
+
+/* REMOVE OLD COLOR BACKGROUNDS */
+body section,
+body .section {
+    background-color: #FFFFFF !important;
+}
+
+/* ================================================
+   CONTACT / SOCIAL MEDIA CARDS
+================================================ */
+
+/* Target social and contact columns */
+[class*="social-card"],
+[class*="contact-card"],
+[class*="social-item"],
+[class*="contact-item"],
+[class*="social-link"],
+[class*="contact-link"] {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #E5E5E5
+    ) !important;
+
+    border: 1px solid #D0D0D0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07) !important;
+}
+
+/* Remove original platform colors */
+[class*="instagram"],
+[class*="facebook"],
+[class*="tiktok"],
+[class*="email"],
+[class*="phone"],
+[class*="location"] {
+    background-color: #EEEEEE !important;
+}
+
+/* Contact card text */
+[class*="social-card"] *,
+[class*="contact-card"] *,
+[class*="social-item"] *,
+[class*="contact-item"] * {
+    color: #111111 !important;
+}
+
+/* Contact icon boxes */
+[class*="social-icon"],
+[class*="contact-icon"],
+[class*="icon-box"] {
+    background: linear-gradient(
+        135deg,
+        #222222,
+        #666666
+    ) !important;
+
+    border-radius: 12px !important;
+}
+
+[class*="social-icon"] i,
+[class*="contact-icon"] i,
+[class*="social-icon"] svg,
+[class*="contact-icon"] svg {
+    color: #FFFFFF !important;
+    fill: currentColor;
+}
+
+/* ================================================
+   SERVICES SECTION - FIX TEXT VISIBILITY
+================================================ */
+
+section[id*="service"],
+section[class*="service"],
+.services,
+.services-section,
+#services {
+    background: #FFFFFF !important;
+}
+
+/* Services main heading */
+section[id*="service"] h1,
+section[id*="service"] h2,
+section[class*="service"] h1,
+section[class*="service"] h2,
+.services h1,
+.services h2,
+.services-section h1,
+.services-section h2,
+#services h1,
+#services h2 {
+    color: #111111 !important;
+}
+
+/* Services subtitle and descriptions */
+section[id*="service"] p,
+section[class*="service"] p,
+section[id*="service"] span,
+section[class*="service"] span,
+.services p,
+.services span,
+.services-section p,
+.services-section span,
+#services p,
+#services span {
+    color: #444444 !important;
+}
+
+/* Service rows and cards */
+section[id*="service"] a,
+section[class*="service"] a,
+section[id*="service"] [class*="item"],
+section[class*="service"] [class*="item"],
+.services .service-card,
+.services-section .service-card,
+#services .service-card {
+    background: linear-gradient(
+        110deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+
+    border: 1px solid #D0D0D0 !important;
+    border-radius: 10px !important;
+}
+
+/* All service titles */
+section[id*="service"] h3,
+section[class*="service"] h3,
+section[id*="service"] h4,
+section[class*="service"] h4,
+.services h3,
+.services-section h3,
+#services h3 {
+    color: #111111 !important;
+    font-weight: 700 !important;
+}
+
+/* Service descriptions */
+section[id*="service"] p,
+section[class*="service"] p,
+.services .description,
+.services-section .description {
+    color: #444444 !important;
+}
+
+/* Let's Discuss links */
+section[id*="service"] a,
+section[class*="service"] a,
+.services a,
+.services-section a,
+#services a {
+    color: #111111 !important;
+    font-weight: 600 !important;
+}
+
+/* Service hover */
+section[id*="service"] a:hover,
+section[class*="service"] a:hover,
+.services a:hover,
+.services-section a:hover {
+    background: #E0E0E0 !important;
+    color: #555555 !important;
+}
+
+/* ================================================
+   SERVICE ICONS
+================================================ */
+
+section[id*="service"] [class*="icon"],
+section[class*="service"] [class*="icon"] {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #555555
+    ) !important;
+
+    border-radius: 10px !important;
+}
+
+section[id*="service"] [class*="icon"] *,
+section[class*="service"] [class*="icon"] * {
+    color: #FFFFFF !important;
+}
+
+/* ================================================
+   SECTION HEADINGS
+================================================ */
+
+.section-title,
+.section-heading {
+    color: #111111 !important;
+}
+
+.section-title *,
+.section-heading * {
+    color: #111111 !important;
+}
+
+/* ================================================
+   BUTTONS
+================================================ */
+
+button,
+.btn {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #555555
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: 1px solid #222222 !important;
+}
+
+button *,
+.btn * {
+    color: #FFFFFF !important;
+}
+
+/* ================================================
+   FOOTER
+================================================ */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #333333
+    ) !important;
+}
+
+footer,
+footer p,
+footer span,
+footer a,
+footer h1,
+footer h2,
+footer h3 {
+    color: #FFFFFF !important;
+}
+
+/* ================================================
+   REMOVE OLD YELLOW TEXT COLORS
+================================================ */
+
+[style*="color: #d"],
+[style*="color: rgb(2"] {
+    color: #111111 !important;
+}
+
+/* ================================================
+   MOBILE RESPONSIVENESS
+================================================ */
+
+@media screen and (max-width: 768px) {
+
+    [class*="social-card"],
+    [class*="contact-card"],
+    [class*="service-card"] {
+        border-radius: 10px !important;
+    }
+
+    section[id*="service"] a,
+    section[class*="service"] a {
+        padding: 15px !important;
+    }
+
+}
+
+/* =========================================
+   YWE PRODUCTION - CONTACT SECTION
+   LOGO COLORS ONLY, NOT COLORED BOXES
+========================================= */
+
+/* Contact cards: clean backgrounds */
+a[href*="instagram.com"],
+a[href*="facebook.com"],
+a[href*="tiktok.com"],
+a[href^="mailto:"],
+a[href^="tel:"] {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+
+    border: 1px solid #D5D5D5 !important;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06) !important;
+}
+
+/* Remove colored icon backgrounds */
+a[href*="instagram.com"] [class*="icon"],
+a[href*="facebook.com"] [class*="icon"],
+a[href*="tiktok.com"] [class*="icon"],
+a[href^="mailto:"] [class*="icon"],
+a[href^="tel:"] [class*="icon"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Actual social media logos */
+a[href*="instagram.com"] i,
+a[href*="facebook.com"] i,
+a[href*="tiktok.com"] i,
+a[href*="instagram.com"] svg,
+a[href*="facebook.com"] svg,
+a[href*="tiktok.com"] svg {
+    color: #111111 !important;
+    fill: #111111 !important;
+    filter: grayscale(100%) brightness(0.2) !important;
+}
+
+/* Email, phone and location icons */
+a[href^="mailto:"] i,
+a[href^="tel:"] i,
+a[href^="mailto:"] svg,
+a[href^="tel:"] svg {
+    color: #111111 !important;
+    fill: #111111 !important;
+}
+
+/* All contact card text */
+a[href*="instagram.com"] *,
+a[href*="facebook.com"] *,
+a[href*="tiktok.com"] *,
+a[href^="mailto:"] *,
+a[href^="tel:"] * {
+    color: #111111 !important;
+}
+
+/* Hover effect */
+a[href*="instagram.com"]:hover,
+a[href*="facebook.com"]:hover,
+a[href*="tiktok.com"]:hover,
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+    background: linear-gradient(
+        135deg,
+        #E5E5E5,
+        #FFFFFF
+    ) !important;
+
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+
+/* YWE PRODUCTION - LET'S CONNECT */
+
+/* Plain light backgrounds for all cards */
+a[href*="instagram.com"],
+a[href*="facebook.com"],
+a[href*="tiktok.com"],
+a[href^="mailto:"],
+a[href^="tel:"] {
+    background: #F7F7F7 !important;
+    border: 1px solid #E5E5E5 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important;
+}
+
+/* Remove colored backgrounds from icon containers */
+a[href*="instagram.com"] [class*="icon"],
+a[href*="facebook.com"] [class*="icon"],
+a[href*="tiktok.com"] [class*="icon"],
+a[href^="mailto:"] [class*="icon"],
+a[href^="tel:"] [class*="icon"] {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Instagram - original gradient */
+a[href*="instagram.com"] i,
+a[href*="instagram.com"] svg {
+    color: #C13584 !important;
+    fill: #C13584 !important;
+}
+
+/* Facebook - blue */
+a[href*="facebook.com"] i,
+a[href*="facebook.com"] svg {
+    color: #1877F2 !important;
+    fill: #1877F2 !important;
+}
+
+/* TikTok - original brand colors */
+a[href*="tiktok.com"] i,
+a[href*="tiktok.com"] svg {
+    color: #111111 !important;
+    fill: #111111 !important;
+}
+
+/* Email - warm brown */
+a[href^="mailto:"] i,
+a[href^="mailto:"] svg {
+    color: #A8794F !important;
+    fill: #A8794F !important;
+}
+
+/* Phone - green */
+a[href^="tel:"] i,
+a[href^="tel:"] svg {
+    color: #26966D !important;
+    fill: #26966D !important;
+}
+
+/* All text remains black */
+a[href*="instagram.com"] *,
+a[href*="facebook.com"] *,
+a[href*="tiktok.com"] *,
+a[href^="mailto:"] *,
+a[href^="tel:"] * {
+    color: #111111;
+}
+
+/* Hover */
+a[href*="instagram.com"]:hover,
+a[href*="facebook.com"]:hover,
+a[href*="tiktok.com"]:hover,
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+    background: #EEEEEE !important;
+    transition: 0.3s ease;
+}
+
+/* YWE PRODUCTION - LET'S CONNECT */
+
+/* All contact card backgrounds */
+.contact-card,
+.social-card,
+.contact-item,
+.social-item {
+    background: #FFFFFF !important;
+    border: 1px solid #E5E5E5 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06) !important;
+}
+
+/* ALL TEXT BLACK */
+.contact-card h1,
+.contact-card h2,
+.contact-card h3,
+.contact-card p,
+.contact-card span,
+.contact-card a,
+.social-card h1,
+.social-card h2,
+.social-card h3,
+.social-card p,
+.social-card span,
+.social-card a,
+.contact-item *,
+.social-item * {
+    color: #000000 !important;
+}
+
+/* Instagram icon */
+.instagram-icon {
+    color: #D62976 !important;
+}
+
+/* Facebook icon */
+.facebook-icon {
+    color: #1877F2 !important;
+}
+
+/* TikTok icon */
+.tiktok-icon {
+    color: #111111 !important;
+}
+
+/* Email icon */
+.email-icon {
+    color: #A8794F !important;
+}
+
+/* Phone icon */
+.phone-icon {
+    color: #26966D !important;
+}
+
+/* Location icon */
+.location-icon {
+    color: #D47A3B !important;
+}
+
+/* =====================================
+   YWE PRODUCTION - LET'S CONNECT
+   CLEAN BLACK & WHITE THEME
+===================================== */
+
+/* All social media and contact cards */
+a[href*="instagram.com"],
+a[href*="facebook.com"],
+a[href*="tiktok.com"],
+a[href*="google.com/maps"],
+a[href*="maps.app.goo.gl"],
+a[href^="mailto:"],
+a[href^="tel:"] {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    border: 1px solid #E5E5E5 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important;
+    border-radius: 12px !important;
+}
+
+/* Remove all colored backgrounds inside cards */
+a[href*="instagram.com"] *,
+a[href*="facebook.com"] *,
+a[href*="tiktok.com"] *,
+a[href*="google.com/maps"] *,
+a[href*="maps.app.goo.gl"] *,
+a[href^="mailto:"] *,
+a[href^="tel:"] * {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* Make all icons black */
+a[href*="instagram.com"] i,
+a[href*="facebook.com"] i,
+a[href*="tiktok.com"] i,
+a[href*="google.com/maps"] i,
+a[href*="maps.app.goo.gl"] i,
+a[href^="mailto:"] i,
+a[href^="tel:"] i,
+a[href*="instagram.com"] svg,
+a[href*="facebook.com"] svg,
+a[href*="tiktok.com"] svg,
+a[href*="google.com/maps"] svg,
+a[href*="maps.app.goo.gl"] svg,
+a[href^="mailto:"] svg,
+a[href^="tel:"] svg {
+    color: #000000 !important;
+    fill: #000000 !important;
+    stroke: #000000 !important;
+}
+
+/* All headings and descriptions black */
+a[href*="instagram.com"],
+a[href*="facebook.com"],
+a[href*="tiktok.com"],
+a[href*="google.com/maps"],
+a[href*="maps.app.goo.gl"],
+a[href^="mailto:"],
+a[href^="tel:"] {
+    color: #000000 !important;
+}
+
+/* Hover effect */
+a[href*="instagram.com"]:hover,
+a[href*="facebook.com"]:hover,
+a[href*="tiktok.com"]:hover,
+a[href*="google.com/maps"]:hover,
+a[href*="maps.app.goo.gl"]:hover,
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+    background: #F0F0F0 !important;
+    transition: 0.3s ease;
+}
+
+/* =====================================
+   YWE PRODUCTION - DARK SILVER THEME
+===================================== */
+
+:root {
+    --ywe-black: #171717;
+    --ywe-dark: #303030;
+    --ywe-gray: #777777;
+    --ywe-silver: #B8B8B8;
+    --ywe-light: #D9D9D9;
+    --ywe-white: #F2F2F2;
+}
+
+/* Website background */
+body {
+    background: #E8E8E8 !important;
+    color: #111111 !important;
+}
+
+/* Main sections */
+section,
+.section {
+    background-color: #E8E8E8 !important;
+}
+
+/* Cards and containers */
+.card,
+.service-card,
+.contact-card,
+.project-card {
+    background: linear-gradient(
+        135deg,
+        #F0F0F0,
+        #DCDCDC
+    ) !important;
+
+    border: 1px solid #C5C5C5 !important;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08) !important;
+}
+
+/* All text */
+h1, h2, h3, h4, h5,
+p, span, label, li {
+    color: #171717 !important;
+}
+
+/* Buttons */
+button,
+.btn {
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #444444
+    ) !important;
+
+    color: #FFFFFF !important;
+}
+
+/* Navigation */
+nav,
+.navbar {
+    background: rgba(235,235,235,0.95) !important;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #303030
+    ) !important;
+}
+
+footer * {
+    color: #FFFFFF !important;
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+    background: #F5F5F5 !important;
+    color: #111111 !important;
+    border: 1px solid #BBBBBB !important;
+}
+
+/* Hover effects */
+.card:hover,
+.service-card:hover,
+.project-card:hover {
+    background: #D5D5D5 !important;
+    transition: 0.3s ease;
 }

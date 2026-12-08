@@ -1,118 +1,184 @@
 
-/* GENERAL DESIGN */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* =========================================================
+   YWE PRODUCTION — VIDEO GALLERY
+   Monochrome theme matching the YWE logo.
+========================================================= */
+
+:root {
+    --ywe-black: #111111;
+    --ywe-charcoal: #222222;
+    --ywe-mid: #555555;
+    --ywe-gray: #777777;
+    --ywe-line: #e5e5e5;
+    --ywe-soft: #f4f4f4;
+    --ywe-white: #ffffff;
 }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f3eee4;
-    color: #29251f;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ywe-black);
+    background:
+        radial-gradient(circle at 12% 12%, rgba(0,0,0,.045), transparent 24%),
+        linear-gradient(135deg, #ffffff 0%, #f1f1f1 100%);
 }
-
-/* HEADER */
 .gallery-header {
     text-align: center;
-    padding: 65px 20px 45px;
+    padding: 70px 20px 50px;
     position: relative;
+    background: rgba(255,255,255,.82);
+    border-bottom: 1px solid var(--ywe-line);
 }
 
 .back-link {
     display: inline-block;
-    color: #a47b52;
+    color: var(--ywe-black);
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 700;
     margin-bottom: 35px;
+    transition: .25s ease;
 }
-
-.back-link:hover {
-    color: #29251f;
-}
+.back-link:hover { color: var(--ywe-gray); transform: translateX(-4px); }
 
 .eyebrow {
-    color: #a47b52;
-    letter-spacing: 3px;
+    color: var(--ywe-mid);
+    letter-spacing: 4px;
     font-size: 13px;
-    font-weight: bold;
+    font-weight: 800;
     margin-bottom: 15px;
 }
-
 .gallery-header h1 {
-    font-size: 38px;
+    color: var(--ywe-black);
+    font-size: clamp(30px, 4vw, 46px);
+    letter-spacing: -1px;
     margin-bottom: 15px;
 }
 
 .intro {
-    color: #756d64;
+    color: var(--ywe-gray);
     font-size: 16px;
-    line-height: 1.7;
+    line-height: 1.8;
     max-width: 650px;
     margin: auto;
 }
 
-/* VIDEO GALLERY */
 .gallery-container {
-    max-width: 1200px;
+    max-width: 1280px;
     margin: auto;
-    padding: 20px 30px 70px;
+    padding: 55px 30px 85px;
 }
-
 .video-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
 }
 
 .video-card {
-    background: white;
-    padding: 15px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    min-width: 0;
+    background: var(--ywe-white);
+    padding: 17px;
+    border: 1px solid var(--ywe-line);
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.055);
     overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(0,0,0,.10);
 }
 
 .video-card iframe {
     width: 100%;
     aspect-ratio: 16 / 9;
-    border: none;
-    border-radius: 10px;
+    border: 0;
+    border-radius: 4px;
     display: block;
-    background: #eee8df;
+    background: #111111;
+}
+.video-card h3 {
+    font-size: 17px;
+    margin-top: 17px;
+    color: var(--ywe-black);
+    font-weight: 700;
+}
+
+footer {
+    background: var(--ywe-black);
+    color: var(--ywe-white);
+    text-align: center;
+    padding: 27px 20px;
+}
+footer p { font-size: 13px; letter-spacing: .4px; }
+
+@media (max-width: 900px) {
+    .gallery-container { padding: 40px 22px 65px; }
+    .video-grid { gap: 22px; }
+}
+
+@media (max-width: 700px) {
+    .gallery-header { padding: 48px 18px 38px; }
+    .gallery-header h1 { font-size: 29px; }
+
+}
+
+/* YWE PRODUCTION - MONOCHROME VIDEO GALLERY */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #EEEEEE
+    ) !important;
+    color: #111111 !important;
+}
+
+.gallery-header {
+    background: linear-gradient(
+        120deg,
+        #FFFFFF,
+        #E5E5E5
+    ) !important;
+    border-bottom: 1px solid #CCCCCC;
+}
+
+.gallery-header h1 {
+    color: #111111 !important;
+}
+
+.gallery-header p,
+.intro,
+.eyebrow {
+    color: #666666 !important;
+}
+
+.back-link {
+    color: #111111 !important;
+}
+
+.video-card {
+    background: #FFFFFF !important;
+    border: 1px solid #DDDDDD !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,.07);
 }
 
 .video-card h3 {
-    font-size: 16px;
-    margin-top: 15px;
-    color: #5b4533;
+    color: #111111 !important;
 }
 
-/* FOOTER */
+.video-card iframe {
+    background: #080808;
+}
+
 footer {
-    background: #a47b52;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-footer p {
-    font-size: 13px;
-}
-
-/* MOBILE RESPONSIVE */
-@media (max-width: 700px) {
-
-    .gallery-header h1 {
-        font-size: 28px;
-    }
-
-    .video-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-container {
-        padding: 20px 15px 50px;
-    }
-
+    background: linear-gradient(
+        135deg,
+        #080808,
+        #353535
+    ) !important;
+    color: #FFFFFF !important;
 }
